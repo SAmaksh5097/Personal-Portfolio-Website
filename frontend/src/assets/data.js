@@ -7,6 +7,7 @@ import rag from '../assets/ragpross.png'
 import scrap from '../assets/scrapbookss.png'
 import jdfit from '../assets/jdfitss.png'
 import automationss from '../assets/automationss.png'
+import docuhive from '../assets/docuhive.png'
 export const projects = [
     {
         title: 'Personal Portfolio Website',
@@ -15,6 +16,14 @@ export const projects = [
         github:'https://github.com/SAmaksh5097/Personal-Portfolio-Website',
         link:'https://samaksh-arzare.vercel.app/',
         skills: ['React', 'Tailwind CSS', 'Framer Motion']
+    },
+    {
+        title: 'DocuHive',
+        description: 'A multi-user RAG platform that retrieves relevant information from uploaded documents to generate context-aware answers.',
+        image: docuhive,
+        github:'https://github.com/SAmaksh5097/DocuHive',
+        link: 'https://docuhive.vercel.app/',
+        skills:['React','FastAPI','Redis', 'ARQ', 'RAG']
     },
     {
         title: 'JDFit',
